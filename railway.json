@@ -1,0 +1,7 @@
+{
+  "build": {
+    "nixpacks": {
+      "aptPkgs": ["ffmpeg", "ffprobe"]
+    }
+  }
+}
